@@ -42,4 +42,8 @@
 
 ## 交付狀態
 
-**僅本機完成**（尚未發布、未初始化獨立 Git 或推送遠端）。
+**已發布至 GitHub Pages**（2026-12-17）：
+
+- **公開導讀網址**：https://lushinshang.github.io/brad-smith-ai-cyber-60-days/
+- **繁體中文全譯本**：https://lushinshang.github.io/brad-smith-ai-cyber-60-days/translation-zh.html
+- **GitHub Repository**：https://github.com/lushinshang/brad-smith-ai-cyber-60-days （commit `889513f`）
