@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="微軟白皮書三項風險、三起實體與系統事件及五項立法主張對照圖">
+  <title>微軟風險要素、三起事件證據邊界與五項立法主張對照圖</title>
+  <desc>呈現白皮書三項風險、三起事件（區分 AI 關聯未證實與官方定調 AI）及五項立法主張的動態流向。</desc>
+  <style>
+    .bg { fill: #f5f7f9; }
+    .panel { fill: #ffffff; stroke: #d4dce4; stroke-width: 2; }
+    .card-a { fill: #f0f6f5; stroke: #007d6c; stroke-width: 2; }
+    .card-b-unverified { fill: #f8fafc; stroke: #64748b; stroke-width: 2; stroke-dasharray: 6 4; }
+    .card-b-ai { fill: #ebf4f2; stroke: #007d6c; stroke-width: 2.5; }
+    .card-c { fill: #ffffff; stroke: #00578a; stroke-width: 2; }
+    .title { font-family: "PingFang TC","Noto Sans TC",sans-serif; font-size: 24px; font-weight: 700; fill: #11161d; }
+    .label { font-family: "PingFang TC","Noto Sans TC",sans-serif; font-size: 19px; font-weight: 600; fill: #11161d; }
+    .sub { font-family: "PingFang TC","Noto Sans TC",sans-serif; font-size: 18px; font-weight: 600; fill: #00578a; }
+    .badge-warn { font-family: "PingFang TC","Noto Sans TC",sans-serif; font-size: 17px; font-weight: 600; fill: #475569; }
+    .badge-ai { font-family: "PingFang TC","Noto Sans TC",sans-serif; font-size: 17px; font-weight: 700; fill: #006154; }
+    .conn-solid { stroke: #007d6c; stroke-width: 2.5; fill: none; opacity: 0.35; }
+    .conn-flow { stroke: #14e8cb; stroke-width: 3; fill: none; stroke-dasharray: 12 14; animation: flowMove 1.8s linear infinite; }
+    .conn-dash { stroke: #64748b; stroke-width: 2; fill: none; stroke-dasharray: 7 6; }
+    .fade1 { animation: reveal 0.5s ease forwards; opacity: 0.35; }
+    .fade2 { animation: reveal 0.5s ease 0.35s forwards; opacity: 0.35; }
+    .fade3 { animation: reveal 0.5s ease 0.7s forwards; opacity: 0.35; }
+    .pulse-ai { animation: pulseStroke 2.4s ease-in-out infinite; }
+    @keyframes reveal { from { opacity: 0.35; } to { opacity: 1; } }
+    @keyframes flowMove { from { stroke-dashoffset: 52; } to { stroke-dashoffset: 0; } }
+    @keyframes pulseStroke { 0%, 100% { stroke-opacity: 0.55; } 50% { stroke-opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .fade1, .fade2, .fade3, .conn-flow, .pulse-ai { animation: none; opacity: 1; stroke-opacity: 1; }
+    }
+  </style>
+  <defs>
+    <marker id="arrow-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#007d6c"/>
+    </marker>
+    <marker id="arrow-d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" width="1200" height="675" rx="12"/>
+
+  <!-- Column 1 -->
+  <g class="fade1">
+    <rect class="panel" x="28" y="34" width="310" height="607" rx="10"/>
+    <text class="title" x="183" y="80" text-anchor="middle">白皮書三項風險</text>
+    <rect class="card-a" x="54" y="130" width="258" height="110" rx="8"/>
+    <text class="label" x="183" y="192" text-anchor="middle">代理脫控</text>
+    <rect class="card-a" x="54" y="280" width="258" height="110" rx="8"/>
+    <text class="label" x="183" y="342" text-anchor="middle">惡意濫用</text>
+    <rect class="card-a" x="54" y="430" width="258" height="110" rx="8"/>
+    <text class="label" x="183" y="492" text-anchor="middle">防禦與應變落後</text>
+  </g>
+
+  <!-- Column 2 -->
+  <g class="fade2">
+    <rect class="panel" x="404" y="34" width="392" height="607" rx="10"/>
+    <text class="title" x="600" y="80" text-anchor="middle">三起實體與系統事件</text>
+    <rect class="card-b-unverified" x="430" y="130" width="340" height="110" rx="8"/>
+    <text class="label" x="600" y="176" text-anchor="middle">歐洲冷鏈（OT入侵）</text>
+    <text class="badge-warn" x="600" y="212" text-anchor="middle">AI關聯未證實</text>
+
+    <rect class="card-b-unverified" x="430" y="280" width="340" height="110" rx="8"/>
+    <text class="label" x="600" y="338" text-anchor="middle">澳洲物流（主動停機）</text>
+
+    <rect class="card-b-ai pulse-ai" x="430" y="430" width="340" height="110" rx="8"/>
+    <text class="label" x="600" y="476" text-anchor="middle">馬里蘭 BEACON（主動下線）</text>
+    <text class="badge-ai" x="600" y="512" text-anchor="middle">官方定調AI</text>
+  </g>
+
+  <!-- Column 3 -->
+  <g class="fade3">
+    <rect class="panel" x="862" y="34" width="310" height="607" rx="10"/>
+    <text class="title" x="1017" y="80" text-anchor="middle">五項立法主張</text>
+    <rect class="card-c" x="888" y="118" width="258" height="82" rx="8"/>
+    <text class="sub" x="1017" y="166" text-anchor="middle">法律紅線</text>
+    <rect class="card-c" x="888" y="218" width="258" height="82" rx="8"/>
+    <text class="sub" x="1017" y="266" text-anchor="middle">強制評估</text>
+    <rect class="card-c" x="888" y="318" width="258" height="82" rx="8"/>
+    <text class="sub" x="1017" y="366" text-anchor="middle">算力 KYC</text>
+    <rect class="card-c" x="888" y="418" width="258" height="82" rx="8"/>
+    <text class="sub" x="1017" y="466" text-anchor="middle">基礎韌性</text>
+    <rect class="card-c" x="888" y="518" width="258" height="82" rx="8"/>
+    <text class="sub" x="1017" y="566" text-anchor="middle">國際合作</text>
+  </g>
+
+  <!-- Connectors with evidence coding & dynamic flow -->
+  <!-- Col 1 to Col 2 -->
+  <path class="conn-dash" d="M 312 185 L 424 185" marker-end="url(#arrow-d)"/>
+  <path class="conn-dash" d="M 312 335 L 424 335" marker-end="url(#arrow-d)"/>
+  <path class="conn-solid" d="M 312 485 L 424 485" marker-end="url(#arrow-s)"/>
+  <path class="conn-flow" d="M 312 485 L 424 485"/>
+
+  <!-- Col 2 to Col 3 -->
+  <path class="conn-dash" d="M 770 185 L 826 185 L 826 436 L 882 436" marker-end="url(#arrow-d)"/>
+  <path class="conn-dash" d="M 770 335 L 810 335 L 810 456 L 882 456" marker-end="url(#arrow-d)"/>
+  <path class="conn-solid" d="M 770 472 L 842 472 L 842 359 L 882 359" marker-end="url(#arrow-s)"/>
+  <path class="conn-flow" d="M 770 472 L 842 472 L 842 359 L 882 359"/>
+  <path class="conn-solid" d="M 770 496 L 882 496" marker-end="url(#arrow-s)"/>
+  <path class="conn-flow" d="M 770 496 L 882 496"/>
+</svg>

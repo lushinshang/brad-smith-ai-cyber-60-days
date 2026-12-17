@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" width="720" height="1280" role="img" aria-label="微軟白皮書三項風險、三起實體與系統事件及五項立法主張對照圖">
+  <title>微軟風險要素、三起事件證據邊界與五項立法主張對照圖</title>
+  <desc>呈現白皮書三項風險、三起事件（區分 AI 關聯未證實與官方定調 AI）及五項立法主張的動態流向。</desc>
+  <style>
+    .bg { fill: #f5f7f9; }
+    .panel { fill: #ffffff; stroke: #d4dce4; stroke-width: 2; }
+    .card-a { fill: #f0f6f5; stroke: #007d6c; stroke-width: 2; }
+    .card-b-unverified { fill: #f8fafc; stroke: #64748b; stroke-width: 2; stroke-dasharray: 6 4; }
+    .card-b-ai { fill: #ebf4f2; stroke: #007d6c; stroke-width: 2.5; }
+    .card-c { fill: #ffffff; stroke: #00578a; stroke-width: 2; }
+    .title { font-family: "PingFang TC","Noto Sans TC",sans-serif; font-size: 32px; font-weight: 700; fill: #11161d; }
+    .label { font-family: "PingFang TC","Noto Sans TC",sans-serif; font-size: 27px; font-weight: 600; fill: #11161d; }
+    .sub { font-family: "PingFang TC","Noto Sans TC",sans-serif; font-size: 26px; font-weight: 600; fill: #00578a; }
+    .badge-warn { font-family: "PingFang TC","Noto Sans TC",sans-serif; font-size: 25px; font-weight: 600; fill: #475569; }
+    .badge-ai { font-family: "PingFang TC","Noto Sans TC",sans-serif; font-size: 25px; font-weight: 700; fill: #006154; }
+    .conn-solid { stroke: #007d6c; stroke-width: 3; fill: none; opacity: 0.35; }
+    .conn-flow { stroke: #14e8cb; stroke-width: 3.5; fill: none; stroke-dasharray: 14 14; animation: flowMove 1.8s linear infinite; }
+    .conn-dash { stroke: #64748b; stroke-width: 2.5; fill: none; stroke-dasharray: 8 6; }
+    .fade1 { animation: reveal 0.5s ease forwards; opacity: 0.35; }
+    .fade2 { animation: reveal 0.5s ease 0.35s forwards; opacity: 0.35; }
+    .fade3 { animation: reveal 0.5s ease 0.7s forwards; opacity: 0.35; }
+    .pulse-ai { animation: pulseStroke 2.4s ease-in-out infinite; }
+    @keyframes reveal { from { opacity: 0.35; } to { opacity: 1; } }
+    @keyframes flowMove { from { stroke-dashoffset: 56; } to { stroke-dashoffset: 0; } }
+    @keyframes pulseStroke { 0%, 100% { stroke-opacity: 0.55; } 50% { stroke-opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .fade1, .fade2, .fade3, .conn-flow, .pulse-ai { animation: none; opacity: 1; stroke-opacity: 1; }
+    }
+  </style>
+  <defs>
+    <marker id="arrow-ms" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#007d6c"/>
+    </marker>
+    <marker id="arrow-md" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" width="720" height="1280" rx="14"/>
+
+  <!-- Section 1 -->
+  <g class="fade1">
+    <rect class="panel" x="32" y="24" width="656" height="296" rx="12"/>
+    <text class="title" x="360" y="72" text-anchor="middle">白皮書三項風險</text>
+    <rect class="card-a" x="56" y="96" width="608" height="58" rx="8"/>
+    <text class="label" x="360" y="134" text-anchor="middle">代理脫控</text>
+    <rect class="card-a" x="56" y="168" width="608" height="58" rx="8"/>
+    <text class="label" x="360" y="206" text-anchor="middle">惡意濫用</text>
+    <rect class="card-a" x="56" y="240" width="608" height="58" rx="8"/>
+    <text class="label" x="360" y="278" text-anchor="middle">防禦與應變落後</text>
+  </g>
+
+  <path class="conn-dash" d="M 240 322 L 240 370" marker-end="url(#arrow-md)"/>
+  <path class="conn-solid" d="M 480 322 L 480 370" marker-end="url(#arrow-ms)"/>
+  <path class="conn-flow" d="M 480 322 L 480 370"/>
+
+  <!-- Section 2 -->
+  <g class="fade2">
+    <rect class="panel" x="32" y="378" width="656" height="390" rx="12"/>
+    <text class="title" x="360" y="428" text-anchor="middle">三起實體與系統事件</text>
+    <rect class="card-b-unverified" x="56" y="454" width="608" height="92" rx="8"/>
+    <text class="label" x="360" y="492" text-anchor="middle">歐洲冷鏈（OT入侵）</text>
+    <text class="badge-warn" x="360" y="530" text-anchor="middle">AI關聯未證實</text>
+
+    <rect class="card-b-unverified" x="56" y="558" width="608" height="72" rx="8"/>
+    <text class="label" x="360" y="604" text-anchor="middle">澳洲物流（主動停機）</text>
+
+    <rect class="card-b-ai pulse-ai" x="56" y="644" width="608" height="100" rx="8"/>
+    <text class="label" x="360" y="684" text-anchor="middle">馬里蘭 BEACON（主動下線）</text>
+    <text class="badge-ai" x="360" y="724" text-anchor="middle">官方定調AI</text>
+  </g>
+
+  <path class="conn-dash" d="M 240 770 L 240 818" marker-end="url(#arrow-md)"/>
+  <path class="conn-solid" d="M 480 770 L 480 818" marker-end="url(#arrow-ms)"/>
+  <path class="conn-flow" d="M 480 770 L 480 818"/>
+
+  <!-- Section 3 -->
+  <g class="fade3">
+    <rect class="panel" x="32" y="826" width="656" height="430" rx="12"/>
+    <text class="title" x="360" y="874" text-anchor="middle">五項立法主張</text>
+    <rect class="card-c" x="56" y="900" width="608" height="58" rx="8"/>
+    <text class="sub" x="360" y="938" text-anchor="middle">法律紅線</text>
+    <rect class="card-c" x="56" y="970" width="608" height="58" rx="8"/>
+    <text class="sub" x="360" y="1008" text-anchor="middle">強制評估</text>
+    <rect class="card-c" x="56" y="1040" width="608" height="58" rx="8"/>
+    <text class="sub" x="360" y="1078" text-anchor="middle">算力 KYC</text>
+    <rect class="card-c" x="56" y="1110" width="608" height="58" rx="8"/>
+    <text class="sub" x="360" y="1148" text-anchor="middle">基礎韌性</text>
+    <rect class="card-c" x="56" y="1180" width="608" height="58" rx="8"/>
+    <text class="sub" x="360" y="1218" text-anchor="middle">國際合作</text>
+  </g>
+</svg>
